@@ -1,0 +1,7 @@
+{
+  "name": "SNSU app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
